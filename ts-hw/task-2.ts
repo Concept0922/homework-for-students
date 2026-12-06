@@ -5,7 +5,17 @@
     та призначити його тип об'єкту product.
 */
 
-const product = {
+interface Product {
+    title: string;
+    price: number;
+    description?: string;
+}
+
+const product: Product = {
     title: "Телефон",
     price: 1000
 };
+
+console.log(product);
+
+export {};

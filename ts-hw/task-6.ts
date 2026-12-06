@@ -9,7 +9,25 @@
 */
 
 interface User {
-    name: string;
-    age: number;
-    email: string;
+  name: string;
+  age: number;
+  email: string;
 }
+
+type FullUser = Required<User>;
+
+type PartialUser = Partial<User>;
+
+const fullUser: FullUser = {
+  name: 'Іван',
+  age: 25,
+  email: 'ivan@example.com',
+};
+
+const partialUser: PartialUser = {
+  name: 'Олена',
+};
+
+console.log(fullUser, partialUser);
+
+export {};

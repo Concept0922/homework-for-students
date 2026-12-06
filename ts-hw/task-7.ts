@@ -9,8 +9,27 @@
 */
 
 interface Product {
-    id: number;
-    title: string;
-    price: number;
-    description: string;
+  id: number;
+  title: string;
+  price: number;
+  description: string;
 }
+
+type ProductPreview = Pick<Product, 'title' | 'price'>;
+
+type ProductWithoutDescription = Omit<Product, 'description'>;
+
+const preview: ProductPreview = {
+  title: 'Ноутбук',
+  price: 30000,
+};
+
+const productWithoutDescription: ProductWithoutDescription = {
+  id: 1,
+  title: 'Ноутбук',
+  price: 30000,
+};
+
+console.log(preview, productWithoutDescription);
+
+export {};
